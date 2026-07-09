@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Soundboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Browser Soundboard</h1>
+
+    <div class="controls">
+
+        <label>Volume</label>
+
+        <input
+            type="range"
+            id="volume"
+            min="0"
+            max="100"
+            value="50">
+
+        <button id="stopBtn">
+            Stop All
+        </button>
+
+    </div>
+
+    <div class="sound-grid">
+
+        <button class="sound-btn" data-sound="sounds/sound1.mp3">🔔 Bell</button>
+        <button class="sound-btn" data-sound="sounds/sound2.mp3">👏 Clap</button>
+        <button class="sound-btn" data-sound="sounds/sound3.mp3">😂 Laugh</button>
+        <button class="sound-btn" data-sound="sounds/sound4.mp3">🚪 Door</button>
+        <button class="sound-btn" data-sound="sounds/sound5.mp3">🐶 Dog</button>
+        <button class="sound-btn" data-sound="sounds/sound6.mp3">🐱 Cat</button>
+        <button class="sound-btn" data-sound="sounds/sound7.mp3">🎸 Guitar</button>
+        <button class="sound-btn" data-sound="sounds/sound8.mp3">🎹 Piano</button>
+        <button class="sound-btn" data-sound="sounds/sound9.mp3">🚗 Car</button>
+        <button class="sound-btn" data-sound="sounds/sound10.mp3">🌧 Rain</button>
+        <button class="sound-btn" data-sound="sounds/sound11.mp3">⚡ Thunder</button>
+        <button class="sound-btn" data-sound="sounds/sound12.mp3">🎉 Party</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
